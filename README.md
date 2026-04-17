@@ -13,7 +13,7 @@ Run the program using the ./employees command in linux based systems
 ## Generating Documentation
 Generate the HTML documentation using the following command:
 -doxygen doxyConfig
--open with html/index.html
+-open html/index.html
 
 ## Files Included
 * 'main.cpp'
