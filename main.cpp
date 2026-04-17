@@ -6,6 +6,9 @@
 
 using namespace std;
 
+/**
+ *@brief runs a series of tests on an Employee object
+ */
 void runEmployeeTests(Employee & e);
 
 int main() {
